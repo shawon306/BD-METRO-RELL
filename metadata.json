@@ -1,0 +1,6 @@
+{
+  "name": "DhakaMetro — BD Metro Rail Fare & Route Guide",
+  "description": "Complete Bangladesh (Dhaka) MRT Line-6 station-to-station ticket fare calculator, nearest station GPS locator, interactive route map, and all-station fare matrix.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": []
+}
